@@ -1,0 +1,32 @@
+# AGENTS.md — SigmaOS-sleep
+
+## Build & Test
+
+```sh
+cargo build
+cargo test
+cargo clippy --all-targets -- -D warnings
+cargo fmt --check
+```
+
+## Rules
+
+- No unsafe code in `src/main.rs` (`#![forbid(unsafe_code)]`); libc FFI
+  confined to `src/lib.rs`.
+- No hardcoded secrets — env vars or secret manager only.
+- GPL-3.0-or-later. SigmaOS identity only; no upstream project references.
+- Single `main` branch; tests follow AAA pattern.
+- Component manifest: `COMPONENT.toml`. Interconnect: `tools-sigmaos.sh`.
+- NO DEMO & NO STUB — real working code only.
+- Fidelity target: byte-identical observable behaviour vs the reference
+  tool where applicable.
+
+## Component notes
+
+- sleep(1)-compatible interval sleeper: faithful port of GNU coreutils
+  sleep — libc strtod interval parsing (hex floats, inf/nan, ERANGE,
+  leading whitespace), s/m/h/d suffix scaling, per-operand
+  "invalid time interval" diagnostics with locale quoting, operand
+  summation, getopt_long with empty optstring (only --help/--version),
+  `sleep --` argc==2 quirk (sleeps 0, no missing-operand error), and
+  xnanosleep with EINTR retry.
