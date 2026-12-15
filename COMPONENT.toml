@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-sleep"
+tier = 2
+stability = "stable"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "sleep(1)-compatible pause-for-interval tool"
+upstream = []
+
+[contract]
+provides = ["sleep"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "14 integration tests; 31/31 differential cases byte-identical vs GNU sleep 9.4"
+next_milestone = "Maintained"
