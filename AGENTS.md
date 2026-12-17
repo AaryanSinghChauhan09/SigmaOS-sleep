@@ -30,3 +30,7 @@ cargo fmt --check
   summation, getopt_long with empty optstring (only --help/--version),
   `sleep --` argc==2 quirk (sleeps 0, no missing-operand error), and
   xnanosleep with EINTR retry.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-sleep-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
