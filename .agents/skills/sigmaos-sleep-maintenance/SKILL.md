@@ -1,6 +1,6 @@
 ---
 name: sigmaos-sleep-maintenance
-description: Maintain SigmaOS-sleep (system): sleep(1)-compatible pause-for-interval tool
+description: "Maintain SigmaOS-sleep (system): sleep(1)-compatible pause-for-interval tool"
 ---
 
 # SigmaOS-sleep Maintenance & Parity Skill
