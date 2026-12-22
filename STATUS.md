@@ -16,7 +16,7 @@
 
 ## Contract
 
-- Provides: `sleep`
+- Provides:  `sleep`
 - Depends on: —
 - Interconnect hook: `tools-sigmaos.sh`
 
