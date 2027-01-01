@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: sleep(1)-compatible pause-for-interval tool
- sleep(1)-compatible pause-for-interval tool
+ SigmaOS component: sleep(1)-compatible pause-for-interval tool
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
