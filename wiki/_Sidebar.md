@@ -1,6 +1,7 @@
 ## SigmaOS-sleep
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-sleep — Development Plan
 - [sleep_Wiki](sleep_Wiki.md) — SigmaOS-sleep Component Wiki
 
 ## Fleet
